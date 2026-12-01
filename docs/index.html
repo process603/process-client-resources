@@ -10,7 +10,7 @@
   <link rel="stylesheet" href="./styles.css?v=20261107-language">
   <style>#education-start{margin-bottom:20px}#education-start ol{margin:0 24px 22px;padding-left:22px;color:#405e6c;line-height:1.75}</style>
   <script src="./config.js"></script>
-  <script type="module" src="./app.js?v=20261107-language"></script>
+  <script type="module" src="./app.js?v=20261201-rides"></script>
   <script type="module" src="./language.js?v=20261107-language"></script>
 </head>
 <body>
@@ -30,7 +30,7 @@
           <h1>One place to find<br><span>your next step.</span></h1>
           <p>Find housing, food, health care, benefits, and recovery support. Choose a starting point or search the full directory.</p>
           <label class="search" for="search"><span aria-hidden="true">⌕</span><input id="search" aria-label="Search resources" type="search" autocomplete="off" placeholder="Search resources" aria-controls="resource-list"><kbd>/</kbd></label>
-          <nav class="quick-actions" aria-label="Quick starting points"><a href="./map.html?type=Food%20Pantries">Find food</a><a href="./map.html?type=Shelters">Find shelter</a><a href="./care.html?type=primary-care">Find a doctor</a><a href="./care.html?type=therapy">Find a therapist</a><a href="./map.html">Explore map ↗</a></nav>
+          <nav class="quick-actions" aria-label="Quick starting points"><a href="./map.html?type=Food%20Pantries">Find food</a><a href="./map.html?type=Shelters">Find shelter</a><a href="./care.html?type=primary-care">Find a doctor</a><a href="./care.html?type=therapy">Find a therapist</a><a href="./?category=Medical%20Transportation#resources">Book a Medicaid ride</a><a href="./map.html">Explore map ↗</a></nav>
         </div>
         <aside class="intro-callout"><span class="callout-icon" aria-hidden="true">↗</span><p>Start here, then take it one step at a time.</p><small>If a link is missing or unclear, your case manager can help.</small></aside>
       </div>
@@ -47,6 +47,18 @@
       <div class="resource-tools"><div id="audience-filters" class="audience-filters" role="group" aria-label="Filter housing by audience"></div><span id="result-count" aria-live="polite"></span></div>
       <details class="referral-panel"><summary>Filter by service, insurance, or intake</summary><p>These filters use recorded details, not live availability. “Not verified” means staff have not confirmed that field.</p><div id="referral-filters" class="referral-filters"></div><button id="clear-referral" class="browse-button" type="button">Clear referral filters</button></details>
       <a id="category-guide" class="map-promo" href="./care.html" hidden>Need help getting started? Open the step-by-step guide ↗</a>
+      <aside id="transportation-start" class="language-start" aria-labelledby="transportation-quick-title" hidden>
+        <h3 id="transportation-quick-title">Book a NH Medicaid ride</h3>
+        <p>For a non-emergency ride, call the number for your coverage. Have your Medicaid ID, pickup address, and appointment details ready.</p>
+        <ul><li><strong>AmeriHealth Caritas NH:</strong> <a href="tel:+18333012264">833-301-2264</a><br><small>CTS · book at least two business days ahead</small></li>
+        <li><strong>NH Healthy Families:</strong> <a href="tel:+18885971192">888-597-1192</a><br><small>MTM · book at least two business days ahead</small></li>
+        <li><strong>WellSense:</strong> <a href="tel:+18449097433">844-909-7433</a><br><small>MTM · book at least two business days ahead</small></li>
+        <li><strong>NH Medicaid fee-for-service:</strong> <a href="tel:+18442594780">844-259-4780</a><br><small>CTS · book at least 48 hours ahead</small></li>
+        <li><strong>NH Smiles adult dental (21+):</strong> <a href="tel:+18443046630">844-304-6630</a><br><small>CTS · book at least 48 hours ahead for routine dental visits</small></li></ul>
+        <p><strong>Need a ride home after urgent care or discharge?</strong> Call your medical ride line and follow the after-hours or urgent-ride prompts. For a medical emergency, call <a href="tel:911">911</a>.</p>
+        <p><strong>Driving yourself or riding with a friend or family member?</strong> Call before the trip to ask about approval for mileage reimbursement.</p>
+        <p><a href="https://www.nhhealthyfamilies.com/content/dam/centene/NH%20Healthy%20Families/Medicaid/pdfs/nhmedicaidnemtquicksummaryguide_20251017.pdf">Open or print the full NH Medicaid ride guide (PDF)</a> <small>· Effective Oct. 17, 2025. Includes provider escalation, after-hours instructions, and relay access.</small></p>
+      </aside>
       <aside id="language-start" class="language-start" hidden><h3>Recursos en español / Spanish &amp; Latino resources</h3><p>Community connections, healthcare, education, and immigration support. Each listing explains published language support or how to request it. Confirm eligibility, fees, and appointments directly.</p><p lang="es">Al llamar, puede decir: “Necesito ayuda en español. ¿Tienen personal que hable español o un intérprete?”</p><a href="./map.html?type=Spanish%20%26%20Latino%20Resources">View these resources on the map ↗</a></aside>
       <details id="education-start" class="topic-section" hidden><summary><strong>How do I get started with adult education?</strong><small>Choose a goal, contact a program, and plan your first class.</small></summary><ol><li>Choose what you want help with: a high-school equivalency credential, reading or math, English, or computer skills. Nashua ALC offers HiSET preparation; the NH directory also lists GED and adult diploma options.</li><li>Open a resource below and expand “How do I do this?” for its registration steps. Ask about placement testing, the next start date, and any waitlist.</li><li>Confirm your class schedule, transportation or online access, eligibility, and costs. Preparing for an exam and booking the final exam are separate steps.</li></ol><p><strong>When you call:</strong> “I’d like help with [my goal]. How do I enroll, what do I need to bring, and are there any class or testing fees?”</p></details>
       <div id="resource-list" class="resource-list" aria-live="polite"></div>

@@ -164,6 +164,8 @@ function render() {
   const displayed=preview?startingCategories.map(category=>items.find(item=>item.category===category)).filter(Boolean):items;
   $('#resource-list').replaceChildren(...displayed.map(resourceCard));
   $('#browse-all').hidden=!preview;
+  const transportationStart = $('#transportation-start');
+  if (transportationStart) transportationStart.hidden = state.category !== 'Medical Transportation';
   $('#language-start').hidden=state.category!=='Spanish & Latino Resources';
   $('#category-guide').hidden=!['Primary Care, Dental & Vision','Therapy & Counseling','Family Support & Reunification'].includes(state.category);
   $('#education-start').hidden=state.category!=='Adult Education & GED Prep';
